@@ -1,0 +1,12 @@
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  // Plain static site: Cloudflare serves ./dist directly, no Astro adapter needed.
+  "name": "portfolio",
+  "compatibility_date": "2026-07-27",
+  "assets": {
+    "directory": "./dist"
+  },
+  "observability": {
+    "enabled": true
+  }
+}
