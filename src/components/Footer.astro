@@ -7,7 +7,7 @@ import Container from "./Container.astro";
   <!-- Torn paper edge illusion -->
   <div class="torn-edge" aria-hidden="true"></div>
 
-  <div class="footer-body relative overflow-hidden">
+  <div class="footer-body relative">
 
     <!-- Paper texture -->
     <div class="footer-paper-texture" aria-hidden="true"></div>
@@ -29,7 +29,7 @@ import Container from "./Container.astro";
 
         <!-- Main CTA — handwritten style -->
         <div class="text-center mb-16">
-          <p class="font-mono text-xs uppercase tracking-[0.3em] text-neutral-400 mb-6">
+          <p class="font-mono text-xs uppercase tracking-[0.3em] text-neutral-600 mb-6">
             End of notebook
           </p>
           <h2 class="text-5xl md:text-6xl font-black tracking-tight leading-tight mb-4">
@@ -49,7 +49,7 @@ import Container from "./Container.astro";
             <div class="sticky-note sticky-note-amber rotate-[-1.5deg] group-hover:rotate-0 group-hover:-translate-y-1">
               <div class="text-2xl mb-3 grayscale group-hover:grayscale-0 transition">✉️</div>
               <div class="font-mono text-xs font-bold uppercase tracking-widest text-amber-800">Email</div>
-              <div class="font-mono text-[10px] text-amber-600 mt-1.5 break-all">mosllamkhaled<br/>@gmail.com</div>
+              <div class="font-mono text-[10px] text-amber-800 mt-1.5 break-all">mosllamkhaled<br/>@gmail.com</div>
             </div>
           </a>
 
@@ -59,7 +59,7 @@ import Container from "./Container.astro";
             <div class="sticky-note sticky-note-blue rotate-[1deg] group-hover:rotate-0 group-hover:-translate-y-1">
               <div class="text-2xl mb-3 grayscale group-hover:grayscale-0 transition">💼</div>
               <div class="font-mono text-xs font-bold uppercase tracking-widest text-blue-800">LinkedIn</div>
-              <div class="font-mono text-[10px] text-blue-600 mt-1.5">/in/khaled101</div>
+              <div class="font-mono text-[10px] text-blue-800 mt-1.5">/in/khaled101</div>
             </div>
           </a>
 
@@ -69,7 +69,7 @@ import Container from "./Container.astro";
             <div class="sticky-note sticky-note-rose rotate-[-0.8deg] group-hover:rotate-0 group-hover:-translate-y-1">
               <div class="text-2xl mb-3 grayscale group-hover:grayscale-0 transition">▶️</div>
               <div class="font-mono text-xs font-bold uppercase tracking-widest text-rose-800">YouTube</div>
-              <div class="font-mono text-[10px] text-rose-600 mt-1.5">@Khaledisnt</div>
+              <div class="font-mono text-[10px] text-rose-800 mt-1.5">@Khaledisnt</div>
             </div>
           </a>
 
@@ -86,7 +86,7 @@ import Container from "./Container.astro";
 
         <!-- Attribution & spiral binding illusion -->
         <div class="text-center">
-          <p class="font-mono text-xs text-neutral-400 mb-3">
+          <p class="font-mono text-xs text-neutral-600 mb-3">
             Hand-crafted with care · © 2024 – <span id="footer-year">2025</span>
           </p>
 
@@ -140,8 +140,8 @@ import Container from "./Container.astro";
     right: -4px;
     height: 18px;
     background: #F6EEDC;
-    mask-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 1200 18' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 18 Q15 4 30 12 Q45 2 60 10 Q75 0 90 14 Q105 5 120 11 Q135 1 150 13 Q165 3 180 10 Q195 0 210 15 Q225 6 240 12 Q255 2 270 9 Q285 0 300 14 Q315 5 330 11 Q345 1 360 13 Q375 4 390 10 Q405 0 420 15 Q435 7 450 12 Q465 2 480 9 Q495 0 510 14 Q525 5 540 11 Q555 1 570 13 Q585 3 600 10 Q615 0 630 15 Q645 6 660 12 Q675 2 690 9 Q705 0 720 14 Q735 5 750 11 Q765 1 780 13 Q795 4 810 10 Q825 0 840 15 Q855 7 870 12 Q885 2 900 9 Q915 0 930 14 Q945 5 960 11 Q975 1 990 13 Q1005 3 1020 10 Q1035 0 1050 15 Q1065 6 1080 12 Q1095 2 1110 9 Q1125 0 1140 14 Q1155 5 1170 11 Q1185 1 1200 13 L1200 18 L0 18 Z' fill='white'/%3E%3C/svg%3E");
-    -webkit-mask-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 1200 18' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 18 Q15 4 30 12 Q45 2 60 10 Q75 0 90 14 Q105 5 120 11 Q135 1 150 13 Q165 3 180 10 Q195 0 210 15 Q225 6 240 12 Q255 2 270 9 Q285 0 300 14 Q315 5 330 11 Q345 1 360 13 Q375 4 390 10 Q405 0 420 15 Q435 7 450 12 Q465 2 480 9 Q495 0 510 14 Q525 5 540 11 Q555 1 570 13 Q585 3 600 10 Q615 0 630 15 Q645 6 660 12 Q675 2 690 9 Q705 0 720 14 Q735 5 750 11 Q765 1 780 13 Q795 4 810 10 Q825 0 840 15 Q855 7 870 12 Q885 2 900 9 Q915 0 930 14 Q945 5 960 11 Q975 1 990 13 Q1005 3 1020 10 Q1035 0 1050 15 Q1065 6 1080 12 Q1095 2 1110 9 Q1125 0 1140 14 Q1155 5 1170 11 Q1185 1 1200 13 L1200 18 L0 18 Z' fill='white'/%3E%3C/svg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 1200 18' preserveAspectRatio='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 18 Q15 4 30 12 Q45 2 60 10 Q75 0 90 14 Q105 5 120 11 Q135 1 150 13 Q165 3 180 10 Q195 0 210 15 Q225 6 240 12 Q255 2 270 9 Q285 0 300 14 Q315 5 330 11 Q345 1 360 13 Q375 4 390 10 Q405 0 420 15 Q435 7 450 12 Q465 2 480 9 Q495 0 510 14 Q525 5 540 11 Q555 1 570 13 Q585 3 600 10 Q615 0 630 15 Q645 6 660 12 Q675 2 690 9 Q705 0 720 14 Q735 5 750 11 Q765 1 780 13 Q795 4 810 10 Q825 0 840 15 Q855 7 870 12 Q885 2 900 9 Q915 0 930 14 Q945 5 960 11 Q975 1 990 13 Q1005 3 1020 10 Q1035 0 1050 15 Q1065 6 1080 12 Q1095 2 1110 9 Q1125 0 1140 14 Q1155 5 1170 11 Q1185 1 1200 13 L1200 18 L0 18 Z' fill='white'/%3E%3C/svg%3E");
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 1200 18' preserveAspectRatio='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 18 Q15 4 30 12 Q45 2 60 10 Q75 0 90 14 Q105 5 120 11 Q135 1 150 13 Q165 3 180 10 Q195 0 210 15 Q225 6 240 12 Q255 2 270 9 Q285 0 300 14 Q315 5 330 11 Q345 1 360 13 Q375 4 390 10 Q405 0 420 15 Q435 7 450 12 Q465 2 480 9 Q495 0 510 14 Q525 5 540 11 Q555 1 570 13 Q585 3 600 10 Q615 0 630 15 Q645 6 660 12 Q675 2 690 9 Q705 0 720 14 Q735 5 750 11 Q765 1 780 13 Q795 4 810 10 Q825 0 840 15 Q855 7 870 12 Q885 2 900 9 Q915 0 930 14 Q945 5 960 11 Q975 1 990 13 Q1005 3 1020 10 Q1035 0 1050 15 Q1065 6 1080 12 Q1095 2 1110 9 Q1125 0 1140 14 Q1155 5 1170 11 Q1185 1 1200 13 L1200 18 L0 18 Z' fill='white'/%3E%3C/svg%3E");
     mask-size: 100% 100%;
     -webkit-mask-size: 100% 100%;
   }
@@ -155,7 +155,7 @@ import Container from "./Container.astro";
   .footer-paper-texture {
     position: absolute;
     inset: 0;
-    background-image: url('/paper.jpg');
+    background-image: url('../assets/textures/paper.webp');
     background-repeat: repeat;
     background-size: 500px;
     opacity: 0.35;

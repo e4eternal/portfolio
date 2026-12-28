@@ -42,7 +42,7 @@ h1, h2, h3, h4, h5, h6 {
 
     inset:0;
 
-    background-image:url("/paper.jpg");
+    background-image:url("../assets/textures/paper.webp");
 
     background-repeat:repeat;
 
@@ -97,7 +97,7 @@ h1, h2, h3, h4, h5, h6 {
       rgba(255, 255, 255, 0.18),
       rgba(255, 255, 255, 0.18)
     ),
-    url("/tracing.jpg");
+    url("../assets/textures/tracing.webp");
 
   background-size:
     auto,
@@ -129,7 +129,7 @@ h1, h2, h3, h4, h5, h6 {
 
     border-radius:3px;
 
-    background-image:url("/masking-tape-texture.jpg");
+    background-image:url("../assets/textures/tape.webp");
 
     background-size:120px;
 }

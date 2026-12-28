@@ -7,8 +7,8 @@ import Container from "./Container.astro";
 
     <!-- Section header -->
     <div class="mb-16 space-y-4">
-      <p class="font-mono text-orange-600 uppercase tracking-[0.25em] text-sm">
-        03. WRITING
+      <p class="font-mono text-orange-800 uppercase tracking-[0.25em] text-sm">
+        02. WRITING
       </p>
       <h2 class="max-w-2xl text-5xl md:text-6xl font-black leading-tight">
         Translation work.
@@ -29,7 +29,7 @@ import Container from "./Container.astro";
       <article class="tracing-paper relative rounded-[6px] rotate-[-0.4deg] overflow-hidden">
 
         <!-- Page number -->
-        <p class="absolute right-8 top-6 font-mono text-sm tracking-widest text-neutral-400">
+        <p class="absolute right-8 top-6 font-mono text-sm tracking-widest text-neutral-600">
           Page 02
         </p>
 
@@ -41,13 +41,13 @@ import Container from "./Container.astro";
             <div>
               <!-- Translation badge -->
               <div class="inline-flex items-center gap-2 mb-8 px-3 py-1.5 rounded-full border border-orange-200 bg-orange-50">
-                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" class="text-orange-500">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" class="text-orange-800">
                   <path d="M2 3h6M5 3V2M2 3v1a4 4 0 004 4M4.5 7.5A4 4 0 018.5 11h1M8 8l4 4m0 0l-4 4m4-4H8" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
                 </svg>
-                <span class="font-mono text-[11px] uppercase tracking-widest text-orange-600 font-semibold">Translation</span>
+                <span class="font-mono text-[11px] uppercase tracking-widest text-orange-800 font-semibold">Translation</span>
               </div>
 
-              <p class="font-mono text-xs uppercase tracking-[0.2em] text-neutral-400 mb-3">
+              <p class="font-mono text-xs uppercase tracking-[0.2em] text-neutral-600 mb-3">
                 Original work
               </p>
 
@@ -58,7 +58,7 @@ import Container from "./Container.astro";
 
               <div class="flex items-center gap-3 mb-6">
                 <div class="w-6 h-px bg-neutral-400"></div>
-                <p class="font-mono text-sm text-neutral-500">
+                <p class="font-mono text-sm text-neutral-600">
                   Scott H. Young
                 </p>
               </div>
@@ -70,19 +70,19 @@ import Container from "./Container.astro";
 
             <!-- Tags -->
             <div class="mt-8 flex flex-wrap gap-2">
-              <span class="px-3 py-1 rounded-full bg-neutral-100 font-mono text-[11px] text-neutral-500 uppercase tracking-wider">Learning</span>
-              <span class="px-3 py-1 rounded-full bg-neutral-100 font-mono text-[11px] text-neutral-500 uppercase tracking-wider">Productivity</span>
-              <span class="px-3 py-1 rounded-full bg-neutral-100 font-mono text-[11px] text-neutral-500 uppercase tracking-wider">Education</span>
+              <span class="px-3 py-1 rounded-full bg-neutral-100 font-mono text-[11px] text-neutral-600 uppercase tracking-wider">Learning</span>
+              <span class="px-3 py-1 rounded-full bg-neutral-100 font-mono text-[11px] text-neutral-600 uppercase tracking-wider">Productivity</span>
+              <span class="px-3 py-1 rounded-full bg-neutral-100 font-mono text-[11px] text-neutral-600 uppercase tracking-wider">Education</span>
             </div>
 
           </div>
 
           <!-- Right column: Arabic translation card -->
-          <div class="px-8 md:px-10 py-10 md:py-12 flex flex-col justify-between" dir="rtl">
+          <div class="px-8 md:px-10 py-10 md:py-12 flex flex-col justify-between" dir="rtl" lang="ar">
 
             <div>
               <!-- Arabic label -->
-              <p class="font-mono text-xs uppercase tracking-[0.2em] text-neutral-400 mb-3" dir="ltr">
+              <p class="font-mono text-xs uppercase tracking-[0.2em] text-neutral-600 mb-3" dir="ltr" lang="en">
                 Arabic translation · 2021
               </p>
 
@@ -103,13 +103,12 @@ import Container from "./Container.astro";
               target="_blank"
               rel="noopener noreferrer"
               class="read-link group inline-flex items-center gap-3"
-              dir="ltr"
             >
               <span class="text-base font-semibold underline underline-offset-8 decoration-neutral-400 group-hover:decoration-orange-500 transition-colors">
                 اقرأ المقال
               </span>
-              <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" viewBox="0 0 16 16" fill="none">
-                <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <svg class="w-4 h-4 transition-transform group-hover:-translate-x-1" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M13 8H3M7 4L3 8l4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
               </svg>
             </a>
 
@@ -119,12 +118,12 @@ import Container from "./Container.astro";
 
         <!-- Bottom bar — translation note -->
         <div class="border-t border-neutral-200/70 px-8 md:px-10 py-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
-          <p class="font-mono text-xs text-neutral-400">
+          <p class="font-mono text-xs text-neutral-600">
             Translated with permission from the original · Originally published on WordPress
           </p>
           <div class="flex items-center gap-2">
             <span class="w-1.5 h-1.5 rounded-full bg-orange-400 inline-block"></span>
-            <span class="font-mono text-xs text-neutral-500 uppercase tracking-widest">Apr 2021</span>
+            <span class="font-mono text-xs text-neutral-600 uppercase tracking-widest">Apr 2021</span>
           </div>
         </div>
 
@@ -150,14 +149,8 @@ import Container from "./Container.astro";
     letter-spacing: 0;
   }
 
-  /* Read link arrow in LTR inside RTL container */
   .read-link {
-    direction: ltr;
     color: inherit;
     text-decoration: none;
-  }
-
-  .read-link:hover .arabic-arrow {
-    transform: translateX(-4px);
   }
 </style>
